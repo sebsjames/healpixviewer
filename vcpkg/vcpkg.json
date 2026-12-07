@@ -7,6 +7,7 @@
         },
         "freetype",
         "glfw3",
-        "opengl"
+        "opengl",
+        "healpix"
     ]
 }
