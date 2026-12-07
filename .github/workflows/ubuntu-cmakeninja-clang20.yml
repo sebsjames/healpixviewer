@@ -15,7 +15,7 @@ jobs:
   call-workflow-passing-data:
     uses: $/.github/workflows/ubuntu-cmakeninja-template.yml
     with:
-      RUNNER_IMAGE: ubuntu-24.04
+      RUNNER_IMAGE: ubuntu-26.04
       BUILD_TYPE: Release
       COMPILER_PACKAGES: clang-20 clang-tools-20
       CC: clang-20
