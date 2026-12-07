@@ -1,5 +1,12 @@
 # HEALPix Viewer program
 
+![Windows 25 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/windows-cmakevstudio-2025.yml/badge.svg)
+![Mac OS homebrew clang build test](https://github.com/sebsjames/healpixviewer/actions/workflows/mac-cmakeninja-clang.yml/badge.svg)
+![Ubuntu clang 20 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-clang20.yml/badge.svg)
+![Ubuntu clang 22 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-clang22.yml/badge.svg)
+![Ubuntu gcc 15 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-gcc15.yml/badge.svg)
+![Ubuntu gcc 16 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-gcc16.yml/badge.svg)
+
 ![A view of Earth's topograpy and the cosmic microwave background radiation](https://github.com/sebjameswml/healpixviewer/blob/main/images/Earth_and_CMBR.png?raw=true)
 
 This is a simple HEALPix viewer, which uses the [`mplot::HealpixVisual`](https://github.com/sebsjames/mathplot/blob/main/mplot/HealpixVisual.cppm) class from [mathplot](https://github.com/sebsjames/mathplot).

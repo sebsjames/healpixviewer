@@ -1,0 +1,12 @@
+{
+    "name": "mathplot-template",
+    "dependencies": [
+        {
+          "name": "freeglut",
+          "platform": "linux"
+        },
+        "freetype",
+        "glfw3",
+        "opengl"
+    ]
+}
