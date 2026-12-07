@@ -112,7 +112,3 @@ add_executable(viewer viewer.cpp)
 
 # Link our internal library mathplot_modules
 target_link_libraries(viewer mathplot_modules chealpix)
-
-#
-# All done!
-#
