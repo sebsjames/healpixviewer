@@ -5,7 +5,9 @@
 ![Ubuntu clang 20 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-clang20.yml/badge.svg)
 ![Ubuntu clang 22 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-clang22.yml/badge.svg)
 ![Ubuntu gcc 15 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-gcc15.yml/badge.svg)
+<!--
 ![Ubuntu gcc 16 build test](https://github.com/sebsjames/healpixviewer/actions/workflows/ubuntu-cmakeninja-gcc16.yml/badge.svg)
+-->
 
 ![A view of Earth's topograpy and the cosmic microwave background radiation](https://github.com/sebjameswml/healpixviewer/blob/main/images/Earth_and_CMBR.png?raw=true)
 
