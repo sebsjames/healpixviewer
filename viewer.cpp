@@ -42,15 +42,16 @@ int main (int argc, char** argv)
     }
 
     // Read data from the fits file
-    int64_t nside = 0;
     char coordsys[80]; // Might be "C" or "GALACTIC". Not sure what to do with this though!
     char ordering[80]; // NESTED
     // read_healpix_map comes from chealpix. It allocates memory
-    float* hpmap = read_healpix_map (fitsfilename.c_str(), &nside, coordsys, ordering);
+    long nside_long = 0;
+    float* hpmap = read_healpix_map (fitsfilename.c_str(), &nside_long, coordsys, ordering);
     if (!hpmap) {
         std::cout << "Failed to read the healpix map at " << fitsfilename << std::endl;
         return -1;
     }
+    int64_t nside = static_cast<int64_t>(nside_long);
 
     // Visualization parameters that might be set from JSON config
     int32_t order_reduce = 0;
