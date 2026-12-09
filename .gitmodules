@@ -9,4 +9,4 @@
 	url = https://github.com/sebsjames/maths_config
 [submodule "json"]
 	path = json
-	url = https://github.com/nlohmann/json
+	url = https://github.com/sebsjames/json
